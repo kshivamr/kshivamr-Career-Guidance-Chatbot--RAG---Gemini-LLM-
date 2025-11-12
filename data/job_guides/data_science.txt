@@ -1,0 +1,8 @@
+Data Science Career Path
+
+1. Learn Python and SQL for data manipulation.
+2. Study Statistics, Probability, and Linear Algebra.
+3. Learn libraries: NumPy, Pandas, Scikit-learn, TensorFlow.
+4. Work on projects like: Movie Recommendation System, Sentiment Analysis.
+5. Build a portfolio on GitHub and create a LinkedIn profile.
+6. Apply for internships and roles like Data Analyst, ML Engineer.

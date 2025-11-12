@@ -1,0 +1,6 @@
+Data Science: Python, SQL, Statistics, Machine Learning, Deep Learning, Power BI
+Web Development: HTML, CSS, JavaScript, React, Node.js
+Cloud Computing: AWS, Azure, Docker, Kubernetes, Terraform
+Testing: Selenium, JMeter, API Testing, Postman
+AI/ML: TensorFlow, Keras, Scikit-Learn, LangChain, Hugging Face
+Cybersecurity: Network Security, Firewalls, SIEM, Ethical Hacking
